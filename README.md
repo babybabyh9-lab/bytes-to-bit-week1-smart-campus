@@ -30,5 +30,5 @@ Open "index.html" in any web browser.
 
 6. GitHub Pages
 
-Live Website:
+Live Website:https://babybabyh9-lab.github.io/bytes-to-bit-week1-smart-campus/
 
